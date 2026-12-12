@@ -6,13 +6,13 @@ public:
         int end = n - 1;
         
         while (st <= end) {
-            int mid = st + (end - st) / 2; // 1. Move inside the while loop
+            int mid = st + (end - st) / 2; 
             
             if (target == matrix[row][mid]) {
                 return true;
             }
             else if (target < matrix[row][mid]) {
-                end = mid - 1; // 2. Update 'end' instead of 'st'
+                end = mid - 1; 
             }
             else {
                 st = mid + 1;
