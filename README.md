@@ -59,6 +59,7 @@
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0007-reverse-integer) |
 | [0050-powx-n](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0050-powx-n) |
 | [0204-count-primes](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0204-count-primes) |
 ## Recursion
