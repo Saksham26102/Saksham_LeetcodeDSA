@@ -9,6 +9,7 @@
 | [0031-next-permutation](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0053-maximum-subarray](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0053-maximum-subarray) |
+| [0074-search-a-2d-matrix](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -93,6 +94,7 @@
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0033-search-in-rotated-sorted-array) |
+| [0074-search-a-2d-matrix](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0074-search-a-2d-matrix) |
 | [0410-split-array-largest-sum](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -150,4 +152,8 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0204-count-primes) |
+## Matrix
+|  |
+| ------- |
+| [0074-search-a-2d-matrix](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0074-search-a-2d-matrix) |
 <!---LeetCode Topics End-->
