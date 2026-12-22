@@ -2,7 +2,7 @@ class Solution {
 public:
     int subarraySum(vector<int>& nums, int k) {
         unordered_map<int, int> prefixCount;
-        prefixCount[0] = 1; // जब index 0 से ही subarray का sum k हो
+        prefixCount[0] = 1; 
 
         int currSum = 0;
         int count = 0;
