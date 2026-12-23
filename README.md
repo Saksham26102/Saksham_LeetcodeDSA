@@ -25,6 +25,7 @@
 | [0410-split-array-largest-sum](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0560-subarray-sum-equals-k) |
+| [0704-binary-search](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/1552-magnetic-force-between-two-balls) |
 | [2965-find-missing-and-repeated-values](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/2965-find-missing-and-repeated-values) |
@@ -120,6 +121,7 @@
 | [0287-find-the-duplicate-number](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0287-find-the-duplicate-number) |
 | [0410-split-array-largest-sum](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0540-single-element-in-a-sorted-array) |
+| [0704-binary-search](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Saksham26102/Saksham_LeetcodeDSA/tree/master/1552-magnetic-force-between-two-balls) |
 ## Ternary Search
